@@ -73,8 +73,8 @@
     "github_reviewed_at": "2026-11-24T21:01:10Z",
     "nvd_published_at": "2026-07-09T18:16:57Z",
     "severity": "CRITICAL",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "The bridge's unauthenticated MCP endpoint, exposed by default Docker Compose settings, allowed remote command execution."
   },
   "severity": [
     {

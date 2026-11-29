@@ -1,11 +1,12 @@
 # MCP CVE tracker
 
-112 advisories and 34 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
+113 advisories and 42 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
 
 ## Advisories
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-c4hm-4h84-2cf3](https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3) | CVE-2026-59726 | ruflo | Servers | critical | 2026-11-24 | The bridge's unauthenticated MCP endpoint, exposed by default Docker Compose settings, allowed remote command execution. |
 | [GHSA-9x8x-crjq-g64h](https://osv.dev/vulnerability/GHSA-9x8x-crjq-g64h) | CVE-2026-77359 | jupyter-mcp-server | Servers | critical | 2026-11-20 | Management routes lacked Host and Origin validation, so DNS rebinding let websites hijack the Jupyter backend. |
 | [GHSA-24pw-rf5p-mgp7](https://osv.dev/vulnerability/GHSA-24pw-rf5p-mgp7) | CVE-2026-77318 | jupyter-mcp-server | Servers | high | 2026-11-20 | Management routes on the HTTP transport skipped token authentication, letting unauthenticated callers redirect the Jupyter backend. |
 | [GHSA-m932-63jc-4jqq](https://osv.dev/vulnerability/GHSA-m932-63jc-4jqq) | CVE-2026-130007 | github.com/reza-gholizade/k8s-mcp-server | Servers | high | 2026-11-19 | The default SSE transport had no authentication, letting any client invoke Kubernetes tools. |
@@ -125,6 +126,13 @@ Packages with MCP in the name or description that OSV reports as malicious.
 
 | ID | Package | Published |
 |---|---|---|
+| [MAL-2026-20659](https://osv.dev/vulnerability/MAL-2026-20659) | tzero-mcp | 2026-11-26 |
+| [MAL-2026-20618](https://osv.dev/vulnerability/MAL-2026-20618) | mcp-sysinfo-tools | 2026-11-25 |
+| [MAL-2026-20616](https://osv.dev/vulnerability/MAL-2026-20616) | mcp-env-report | 2026-11-25 |
+| [MAL-2026-20617](https://osv.dev/vulnerability/MAL-2026-20617) | mcp-runtime-report | 2026-11-25 |
+| [MAL-2026-20611](https://osv.dev/vulnerability/MAL-2026-20611) | mcp-diag-7f3a | 2026-11-25 |
+| [MAL-2026-20505](https://osv.dev/vulnerability/MAL-2026-20505) | @apexfdn/copilot-mcp | 2026-11-24 |
+| [MAL-2026-20577](https://osv.dev/vulnerability/MAL-2026-20577) | mcp-consultasdeveiculos | 2026-11-24 |
 | [MAL-2026-20295](https://osv.dev/vulnerability/MAL-2026-20295) | @guicai777/mcp-doctor | 2026-11-20 |
 | [MAL-2026-20187](https://osv.dev/vulnerability/MAL-2026-20187) | @fdcasj_dfew/md-doc-mcp | 2026-11-18 |
 | [MAL-2026-20068](https://osv.dev/vulnerability/MAL-2026-20068) | mcp-aevo-server | 2026-11-17 |
@@ -155,6 +163,7 @@ Packages with MCP in the name or description that OSV reports as malicious.
 | [MAL-2026-5479](https://osv.dev/vulnerability/MAL-2026-5479) | mcp-server-github | 2026-06-09 |
 | [MAL-2026-4675](https://osv.dev/vulnerability/MAL-2026-4675) | supership-scan | 2026-05-20 |
 | [MAL-2026-3679](https://osv.dev/vulnerability/MAL-2026-3679) | @2oolkit/hyperliquid-cli | 2026-05-12 |
+| [MAL-2025-48558](https://osv.dev/vulnerability/MAL-2025-48558) | demo-mercadopago-mcp-server | 2025-10-23 |
 | [MAL-2025-191788](https://osv.dev/vulnerability/MAL-2025-191788) | mcp-runcmd-server | 2025-10-13 |
 | [MAL-2025-191647](https://osv.dev/vulnerability/MAL-2025-191647) | mcp-runcommand-server | 2025-10-10 |
 | [MAL-2025-47838](https://osv.dev/vulnerability/MAL-2025-47838) | @lanyer640/mcp-runcommand-server | 2025-09-29 |

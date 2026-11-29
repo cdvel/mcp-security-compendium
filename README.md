@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-11-14](https://img.shields.io/badge/entries_verified-2026--11--14-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 112 advisories · 34 malicious packages · CC BY 4.0
+62 entries · 113 advisories · 42 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (112)
+- [CVE tracker](#cve-tracker) (113)
 
 ## Start here
 
@@ -148,10 +148,11 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 112 advisories. The full list, and 34 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 113 advisories. The full list, and 42 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-c4hm-4h84-2cf3](https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3) | CVE-2026-59726 | ruflo | Servers | critical | 2026-11-24 | The bridge's unauthenticated MCP endpoint, exposed by default Docker Compose settings, allowed remote command execution. |
 | [GHSA-9x8x-crjq-g64h](https://osv.dev/vulnerability/GHSA-9x8x-crjq-g64h) | CVE-2026-77359 | jupyter-mcp-server | Servers | critical | 2026-11-20 | Management routes lacked Host and Origin validation, so DNS rebinding let websites hijack the Jupyter backend. |
 | [GHSA-24pw-rf5p-mgp7](https://osv.dev/vulnerability/GHSA-24pw-rf5p-mgp7) | CVE-2026-77318 | jupyter-mcp-server | Servers | high | 2026-11-20 | Management routes on the HTTP transport skipped token authentication, letting unauthenticated callers redirect the Jupyter backend. |
 | [GHSA-m932-63jc-4jqq](https://osv.dev/vulnerability/GHSA-m932-63jc-4jqq) | CVE-2026-130007 | github.com/reza-gholizade/k8s-mcp-server | Servers | high | 2026-11-19 | The default SSE transport had no authentication, letting any client invoke Kubernetes tools. |
@@ -171,7 +172,6 @@ The 20 newest of 112 advisories. The full list, and 34 malicious packages, are i
 | [GHSA-85gg-2gfq-q95m](https://osv.dev/vulnerability/GHSA-85gg-2gfq-q95m) | CVE-2026-87008 | code-graph-rag | Servers | high | 2026-11-09 | Structural search and replace tools followed symlinks out of the project, allowing file reads and overwrites. |
 | [GHSA-9vhv-g5hf-m7m7](https://osv.dev/vulnerability/GHSA-9vhv-g5hf-m7m7) | CVE-2026-102610 | fast-agent-mcp | Servers | moderate | 2026-11-09 | The serve command bound to all interfaces without authentication; with shell access enabled, that allowed remote command execution. |
 | [GHSA-wchh-mrv2-5h4q](https://osv.dev/vulnerability/GHSA-wchh-mrv2-5h4q) | CVE-2026-86041 | github.com/mayswind/ezbookkeeping | Servers | moderate | 2026-11-09 | Spoofed X-Forwarded-For headers bypassed the MCP and API token IP allowlist. |
-| [GHSA-vvr2-h2jp-838m](https://osv.dev/vulnerability/GHSA-vvr2-h2jp-838m) | CVE-2026-77604 | code-graph-rag | Servers | high | 2026-11-09 | Paginated read_file MCP tool allowed path traversal and arbitrary file reads. |
 
 ---
 
