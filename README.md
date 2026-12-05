@@ -4,7 +4,7 @@
 
 **Sourced, attributed resources and a CVE tracker for Model Context Protocol security.**
 
-![Entries verified 2026-11-29](https://img.shields.io/badge/entries_verified-2026--11--29-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
+![Entries verified 2026-12-01](https://img.shields.io/badge/entries_verified-2026--12--01-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
 62 entries · 125 advisories · 56 malicious packages · CC BY 4.0
 
