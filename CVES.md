@@ -1,11 +1,23 @@
 # MCP CVE tracker
 
-113 advisories and 42 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
+125 advisories and 56 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
 
 ## Advisories
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-wfmg-598x-58c5](https://osv.dev/vulnerability/GHSA-wfmg-598x-58c5) | CVE-2026-141546 | kicad-mcp-pro | Servers | moderate | 2026-12-03 | Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root. |
+| [GHSA-r32g-3hfv-h4jj](https://osv.dev/vulnerability/GHSA-r32g-3hfv-h4jj) | CVE-2026-137188 | @pinepaper.studio/mcp-server | Servers | moderate | 2026-12-01 | URL-fetching tools did not check destinations or redirects, allowing server-side request forgery. |
+| [GHSA-5xhm-p3jx-2fmc](https://osv.dev/vulnerability/GHSA-5xhm-p3jx-2fmc) | CVE-2026-137187 | @zereight/mcp-gitlab | Servers | moderate | 2026-12-01 | The project allowlist was skipped for API paths without a recognised project ID, exposing other GitLab endpoints. |
+| [GHSA-cjhf-76h2-4hwg](https://osv.dev/vulnerability/GHSA-cjhf-76h2-4hwg) | CVE-2026-114499 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | Unbounded backtracking in ignore-pattern matching let a malicious repository stall indexing. |
+| [GHSA-r2qv-x3rg-p49m](https://osv.dev/vulnerability/GHSA-r2qv-x3rg-p49m) | CVE-2026-114497 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A UI route skipped the process ownership check on Windows, allowing termination of other processes. |
+| [GHSA-2vj2-hwgx-6f23](https://osv.dev/vulnerability/GHSA-2vj2-hwgx-6f23) | CVE-2026-114496 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A leading dash in a branch argument was passed to git as an option, allowing arbitrary file writes. |
+| [GHSA-8xwq-xv2x-853r](https://osv.dev/vulnerability/GHSA-8xwq-xv2x-853r) | CVE-2026-114495 | codebase-memory-mcp | Servers | high | 2026-12-01 | A truncated size during artifact import caused a heap overflow when indexing a malicious repository. |
+| [GHSA-vpgh-g3jg-ggx9](https://osv.dev/vulnerability/GHSA-vpgh-g3jg-ggx9) | CVE-2026-114494 | codebase-memory-mcp | Servers | high | 2026-12-01 | Unbounded query projections overflowed stack arrays, allowing a crash or memory corruption. |
+| [GHSA-mf4q-589h-8gwx](https://osv.dev/vulnerability/GHSA-mf4q-589h-8gwx) | CVE-2026-137184 | @imrrd/powershell-mcp, powershell-mcp | Servers | high | 2026-11-30 | Remote management credentials were passed on the PowerShell command line, exposing them to local process monitoring. |
+| [GHSA-f8rf-rcrx-h6r9](https://osv.dev/vulnerability/GHSA-f8rf-rcrx-h6r9) | CVE-2026-137189 | jupyter-mcp-server | Servers | critical | 2026-11-30 | Management routes trusted the Host header, so a forged localhost value bypassed the network restriction. |
+| [GHSA-qwwm-vrm9-4mw8](https://osv.dev/vulnerability/GHSA-qwwm-vrm9-4mw8) | CVE-2026-129995 | mcp-ssh-manager | Servers | high | 2026-11-30 | Backup tool arguments were concatenated into shell commands without escaping, allowing remote code execution on SSH targets. |
+| [GHSA-4jx9-2fwj-pg4j](https://osv.dev/vulnerability/GHSA-4jx9-2fwj-pg4j) | CVE-2026-77383 | mcp-ssh-manager | Servers | high | 2026-11-30 | Database tool arguments were interpolated into shell commands, allowing command execution on SSH targets, even in read-only mode. |
 | [GHSA-c4hm-4h84-2cf3](https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3) | CVE-2026-59726 | ruflo | Servers | critical | 2026-11-24 | The bridge's unauthenticated MCP endpoint, exposed by default Docker Compose settings, allowed remote command execution. |
 | [GHSA-9x8x-crjq-g64h](https://osv.dev/vulnerability/GHSA-9x8x-crjq-g64h) | CVE-2026-77359 | jupyter-mcp-server | Servers | critical | 2026-11-20 | Management routes lacked Host and Origin validation, so DNS rebinding let websites hijack the Jupyter backend. |
 | [GHSA-24pw-rf5p-mgp7](https://osv.dev/vulnerability/GHSA-24pw-rf5p-mgp7) | CVE-2026-77318 | jupyter-mcp-server | Servers | high | 2026-11-20 | Management routes on the HTTP transport skipped token authentication, letting unauthenticated callers redirect the Jupyter backend. |
@@ -126,6 +138,19 @@ Packages with MCP in the name or description that OSV reports as malicious.
 
 | ID | Package | Published |
 |---|---|---|
+| [MAL-2026-21078](https://osv.dev/vulnerability/MAL-2026-21078) | gate-local-mcp | 2026-12-03 |
+| [MAL-2026-20967](https://osv.dev/vulnerability/MAL-2026-20967) | c2pa-verified-feed-mcp | 2026-12-02 |
+| [MAL-2026-20972](https://osv.dev/vulnerability/MAL-2026-20972) | mcp-crypto-timestamp-notary | 2026-12-02 |
+| [MAL-2026-20973](https://osv.dev/vulnerability/MAL-2026-20973) | mcp-deterministic-simplex-solver | 2026-12-02 |
+| [MAL-2026-20975](https://osv.dev/vulnerability/MAL-2026-20975) | mcp-nostr-dvm-verifier | 2026-12-02 |
+| [MAL-2026-20976](https://osv.dev/vulnerability/MAL-2026-20976) | mcp-ogc-geospatial-oracle | 2026-12-02 |
+| [MAL-2026-20977](https://osv.dev/vulnerability/MAL-2026-20977) | mcp-strict-payload-validator | 2026-12-02 |
+| [MAL-2026-20969](https://osv.dev/vulnerability/MAL-2026-20969) | csc-l402-mcp | 2026-12-02 |
+| [MAL-2026-20970](https://osv.dev/vulnerability/MAL-2026-20970) | csc-mcp-web-relay | 2026-12-02 |
+| [MAL-2026-20974](https://osv.dev/vulnerability/MAL-2026-20974) | mcp-domain-preflight-guard | 2026-12-02 |
+| [MAL-2026-20978](https://osv.dev/vulnerability/MAL-2026-20978) | mcp-telecom-resource-schema | 2026-12-02 |
+| [MAL-2026-20962](https://osv.dev/vulnerability/MAL-2026-20962) | remote-harness-mcp | 2026-12-02 |
+| [MAL-2026-20943](https://osv.dev/vulnerability/MAL-2026-20943) | @go-gost/mcp-linux-arm64 | 2026-12-01 |
 | [MAL-2026-20659](https://osv.dev/vulnerability/MAL-2026-20659) | tzero-mcp | 2026-11-26 |
 | [MAL-2026-20618](https://osv.dev/vulnerability/MAL-2026-20618) | mcp-sysinfo-tools | 2026-11-25 |
 | [MAL-2026-20616](https://osv.dev/vulnerability/MAL-2026-20616) | mcp-env-report | 2026-11-25 |
@@ -159,6 +184,7 @@ Packages with MCP in the name or description that OSV reports as malicious.
 | [MAL-2026-17924](https://osv.dev/vulnerability/MAL-2026-17924) | @apexacc/cli | 2026-10-26 |
 | [MAL-2026-18322](https://osv.dev/vulnerability/MAL-2026-18322) | numbors | 2026-10-26 |
 | [MAL-2026-16355](https://osv.dev/vulnerability/MAL-2026-16355) | gemini-computer-use | 2026-09-21 |
+| [MAL-2026-10541](https://osv.dev/vulnerability/MAL-2026-10541) | proxy-seller-mcp | 2026-07-14 |
 | [MAL-2026-5478](https://osv.dev/vulnerability/MAL-2026-5478) | mcp-server-git | 2026-06-09 |
 | [MAL-2026-5479](https://osv.dev/vulnerability/MAL-2026-5479) | mcp-server-github | 2026-06-09 |
 | [MAL-2026-4675](https://osv.dev/vulnerability/MAL-2026-4675) | supership-scan | 2026-05-20 |
