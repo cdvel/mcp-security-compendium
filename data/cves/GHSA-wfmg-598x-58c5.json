@@ -143,8 +143,8 @@
     "github_reviewed_at": "2026-12-03T02:28:48Z",
     "nvd_published_at": "2026-12-02T19:18:01Z",
     "severity": "MODERATE",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root."
   },
   "severity": [
     {

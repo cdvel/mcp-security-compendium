@@ -68,8 +68,8 @@
     "github_reviewed_at": "2026-11-30T19:52:11Z",
     "nvd_published_at": "2026-11-20T19:18:55Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Database tool arguments were interpolated into shell commands, allowing command execution on SSH targets, even in read-only mode."
   },
   "severity": [
     {

@@ -93,8 +93,8 @@
     "github_reviewed_at": "2026-12-01T00:41:55Z",
     "nvd_published_at": "2026-11-20T20:17:11Z",
     "severity": "MODERATE",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "A leading dash in a branch argument was passed to git as an option, allowing arbitrary file writes."
   },
   "severity": [
     {

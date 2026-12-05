@@ -63,8 +63,8 @@
     "github_reviewed_at": "2026-11-30T20:02:31Z",
     "nvd_published_at": "2026-11-20T19:18:44Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Backup tool arguments were concatenated into shell commands without escaping, allowing remote code execution on SSH targets."
   },
   "severity": [
     {

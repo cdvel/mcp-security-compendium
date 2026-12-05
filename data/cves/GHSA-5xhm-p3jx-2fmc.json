@@ -64,8 +64,8 @@
     "github_reviewed_at": "2026-12-01T00:53:25Z",
     "nvd_published_at": "2026-11-30T19:17:56Z",
     "severity": "MODERATE",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "The project allowlist was skipped for API paths without a recognised project ID, exposing other GitLab endpoints."
   },
   "severity": [
     {

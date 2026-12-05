@@ -96,8 +96,8 @@
     "github_reviewed_at": "2026-12-01T00:49:36Z",
     "nvd_published_at": "2026-11-20T20:17:12Z",
     "severity": "MODERATE",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Unbounded backtracking in ignore-pattern matching let a malicious repository stall indexing."
   },
   "severity": [
     {

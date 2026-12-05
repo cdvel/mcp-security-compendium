@@ -94,8 +94,8 @@
     "github_reviewed_at": "2026-12-01T00:37:12Z",
     "nvd_published_at": "2026-11-20T20:17:10Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Unbounded query projections overflowed stack arrays, allowing a crash or memory corruption."
   },
   "severity": [
     {

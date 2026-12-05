@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-11-16](https://img.shields.io/badge/entries_verified-2026--11--16-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 113 advisories · 42 malicious packages · CC BY 4.0
+62 entries · 125 advisories · 56 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (113)
+- [CVE tracker](#cve-tracker) (125)
 
 ## Start here
 
@@ -148,10 +148,22 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 113 advisories. The full list, and 42 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 125 advisories. The full list, and 56 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-wfmg-598x-58c5](https://osv.dev/vulnerability/GHSA-wfmg-598x-58c5) | CVE-2026-141546 | kicad-mcp-pro | Servers | moderate | 2026-12-03 | Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root. |
+| [GHSA-r32g-3hfv-h4jj](https://osv.dev/vulnerability/GHSA-r32g-3hfv-h4jj) | CVE-2026-137188 | @pinepaper.studio/mcp-server | Servers | moderate | 2026-12-01 | URL-fetching tools did not check destinations or redirects, allowing server-side request forgery. |
+| [GHSA-5xhm-p3jx-2fmc](https://osv.dev/vulnerability/GHSA-5xhm-p3jx-2fmc) | CVE-2026-137187 | @zereight/mcp-gitlab | Servers | moderate | 2026-12-01 | The project allowlist was skipped for API paths without a recognised project ID, exposing other GitLab endpoints. |
+| [GHSA-cjhf-76h2-4hwg](https://osv.dev/vulnerability/GHSA-cjhf-76h2-4hwg) | CVE-2026-114499 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | Unbounded backtracking in ignore-pattern matching let a malicious repository stall indexing. |
+| [GHSA-r2qv-x3rg-p49m](https://osv.dev/vulnerability/GHSA-r2qv-x3rg-p49m) | CVE-2026-114497 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A UI route skipped the process ownership check on Windows, allowing termination of other processes. |
+| [GHSA-2vj2-hwgx-6f23](https://osv.dev/vulnerability/GHSA-2vj2-hwgx-6f23) | CVE-2026-114496 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A leading dash in a branch argument was passed to git as an option, allowing arbitrary file writes. |
+| [GHSA-8xwq-xv2x-853r](https://osv.dev/vulnerability/GHSA-8xwq-xv2x-853r) | CVE-2026-114495 | codebase-memory-mcp | Servers | high | 2026-12-01 | A truncated size during artifact import caused a heap overflow when indexing a malicious repository. |
+| [GHSA-vpgh-g3jg-ggx9](https://osv.dev/vulnerability/GHSA-vpgh-g3jg-ggx9) | CVE-2026-114494 | codebase-memory-mcp | Servers | high | 2026-12-01 | Unbounded query projections overflowed stack arrays, allowing a crash or memory corruption. |
+| [GHSA-mf4q-589h-8gwx](https://osv.dev/vulnerability/GHSA-mf4q-589h-8gwx) | CVE-2026-137184 | @imrrd/powershell-mcp, powershell-mcp | Servers | high | 2026-11-30 | Remote management credentials were passed on the PowerShell command line, exposing them to local process monitoring. |
+| [GHSA-f8rf-rcrx-h6r9](https://osv.dev/vulnerability/GHSA-f8rf-rcrx-h6r9) | CVE-2026-137189 | jupyter-mcp-server | Servers | critical | 2026-11-30 | Management routes trusted the Host header, so a forged localhost value bypassed the network restriction. |
+| [GHSA-qwwm-vrm9-4mw8](https://osv.dev/vulnerability/GHSA-qwwm-vrm9-4mw8) | CVE-2026-129995 | mcp-ssh-manager | Servers | high | 2026-11-30 | Backup tool arguments were concatenated into shell commands without escaping, allowing remote code execution on SSH targets. |
+| [GHSA-4jx9-2fwj-pg4j](https://osv.dev/vulnerability/GHSA-4jx9-2fwj-pg4j) | CVE-2026-77383 | mcp-ssh-manager | Servers | high | 2026-11-30 | Database tool arguments were interpolated into shell commands, allowing command execution on SSH targets, even in read-only mode. |
 | [GHSA-c4hm-4h84-2cf3](https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3) | CVE-2026-59726 | ruflo | Servers | critical | 2026-11-24 | The bridge's unauthenticated MCP endpoint, exposed by default Docker Compose settings, allowed remote command execution. |
 | [GHSA-9x8x-crjq-g64h](https://osv.dev/vulnerability/GHSA-9x8x-crjq-g64h) | CVE-2026-77359 | jupyter-mcp-server | Servers | critical | 2026-11-20 | Management routes lacked Host and Origin validation, so DNS rebinding let websites hijack the Jupyter backend. |
 | [GHSA-24pw-rf5p-mgp7](https://osv.dev/vulnerability/GHSA-24pw-rf5p-mgp7) | CVE-2026-77318 | jupyter-mcp-server | Servers | high | 2026-11-20 | Management routes on the HTTP transport skipped token authentication, letting unauthenticated callers redirect the Jupyter backend. |
@@ -160,18 +172,6 @@ The 20 newest of 113 advisories. The full list, and 42 malicious packages, are i
 | [GHSA-q433-mp6c-8v4f](https://osv.dev/vulnerability/GHSA-q433-mp6c-8v4f) | CVE-2026-130008 | github.com/StacklokLabs/sqlite-mcp | Servers | high | 2026-11-19 | Read-only mode checked only for a leading SELECT, so statement chaining and ATTACH allowed database writes. |
 | [GHSA-4rj4-rcrq-gr92](https://osv.dev/vulnerability/GHSA-4rj4-rcrq-gr92) |  | safari-mcp | Servers | moderate | 2026-11-19 | Unescaped backslashes in tool arguments let attackers break out of JavaScript string literals and run code in the page. |
 | [GHSA-mx6p-3fg7-v6pj](https://osv.dev/vulnerability/GHSA-mx6p-3fg7-v6pj) | CVE-2026-77283 | obsidian-sync-mcp | Servers | high | 2026-11-19 | Missing Host and Origin validation let a public website drive the user's vault through DNS rebinding. |
-| [GHSA-833v-v58w-294h](https://osv.dev/vulnerability/GHSA-833v-v58w-294h) | CVE-2026-76807 | @doist/todoist-mcp | Servers | critical | 2026-11-19 | HTTP server accepted attacker-controlled Host and Origin headers, so DNS rebinding let websites invoke tools. |
-| [GHSA-w42c-h7hr-f67p](https://osv.dev/vulnerability/GHSA-w42c-h7hr-f67p) | CVE-2026-62964 | github.com/zzet/gortex | Servers | high | 2026-11-19 | Write tools exempted absolute paths from repository confinement, allowing arbitrary file writes and code execution. |
-| [GHSA-vg83-hcp4-5qcc](https://osv.dev/vulnerability/GHSA-vg83-hcp4-5qcc) | CVE-2026-75518 | @apireno/domshell | Servers | moderate | 2026-11-19 | A tool that evaluates JavaScript was classed read-only, so it ran without write permission and misled approval prompts. |
-| [GHSA-2m9m-6cr5-9x25](https://osv.dev/vulnerability/GHSA-2m9m-6cr5-9x25) | CVE-2026-63129 | @connorbritain/mssql-mcp-core, @connorbritain/mssql-mcp-reader, @connorbritain/mssql-mcp-server, @connorbritain/mssql-mcp-writer | Servers | high | 2026-11-19 | Write tools interpolated table names and WHERE clauses into T-SQL, allowing SQL injection. |
-| [GHSA-gj7r-p794-hhq5](https://osv.dev/vulnerability/GHSA-gj7r-p794-hhq5) | CVE-2026-129235 | github.com/kubeshark/kubeshark | Servers | moderate | 2026-11-16 | The download tool wrote fetched bytes to an unvalidated destination path, allowing arbitrary file writes. |
-| [GHSA-8vf2-hxg5-crqh](https://osv.dev/vulnerability/GHSA-8vf2-hxg5-crqh) | CVE-2026-129236 | github.com/kubeshark/kubeshark | Servers | high | 2026-11-16 | The start tool passed an unvalidated pod_regex into a command line, allowing argument injection and cluster takeover. |
-| [GHSA-jq3q-62jc-fqq9](https://osv.dev/vulnerability/GHSA-jq3q-62jc-fqq9) | CVE-2026-68934 | code-review-mcp-server | Servers | high | 2026-11-16 | Tool parameters were interpolated into shell commands, allowing arbitrary command execution on the host. |
-| [GHSA-q6jf-24jf-m3cg](https://osv.dev/vulnerability/GHSA-q6jf-24jf-m3cg) | CVE-2026-120792 | @microsoft/aspire-cli, @microsoft/aspire-cli-linux-arm64, @microsoft/aspire-cli-linux-musl-x64, @microsoft/aspire-cli-linux-x64, @microsoft/aspire-cli-osx-arm64, @microsoft/aspire-cli-osx-x64, Aspire.Cli, Aspire.Cli.linux-arm64, Aspire.Cli.linux-musl-x64, Aspire.Cli.linux-x64, Aspire.Cli.osx-arm64, Aspire.Cli.osx-x64 | Clients and hosts | high | 2026-11-11 | Deprecated MCP configuration scanner wrote configuration content to insecure temporary files. |
-| [GHSA-5m6c-38r8-5w76](https://osv.dev/vulnerability/GHSA-5m6c-38r8-5w76) | CVE-2026-102943 | github.com/dagu-org/dagu/v2 | Servers | moderate | 2026-11-10 | MCP tools bypassed the path containment fix, allowing YAML file reads outside the workspace. |
-| [GHSA-85gg-2gfq-q95m](https://osv.dev/vulnerability/GHSA-85gg-2gfq-q95m) | CVE-2026-87008 | code-graph-rag | Servers | high | 2026-11-09 | Structural search and replace tools followed symlinks out of the project, allowing file reads and overwrites. |
-| [GHSA-9vhv-g5hf-m7m7](https://osv.dev/vulnerability/GHSA-9vhv-g5hf-m7m7) | CVE-2026-102610 | fast-agent-mcp | Servers | moderate | 2026-11-09 | The serve command bound to all interfaces without authentication; with shell access enabled, that allowed remote command execution. |
-| [GHSA-wchh-mrv2-5h4q](https://osv.dev/vulnerability/GHSA-wchh-mrv2-5h4q) | CVE-2026-86041 | github.com/mayswind/ezbookkeeping | Servers | moderate | 2026-11-09 | Spoofed X-Forwarded-For headers bypassed the MCP and API token IP allowlist. |
 
 ---
 

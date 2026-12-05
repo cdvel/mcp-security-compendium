@@ -95,8 +95,8 @@
     "github_reviewed_at": "2026-12-01T00:39:56Z",
     "nvd_published_at": "2026-11-20T20:17:10Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "A truncated size during artifact import caused a heap overflow when indexing a malicious repository."
   },
   "severity": [
     {

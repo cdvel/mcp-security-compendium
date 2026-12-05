@@ -135,7 +135,7 @@
     "nvd_published_at": null,
     "severity": "CRITICAL",
     "component": "servers",
-    "triage": "pending"
+    "summary_short": "Management routes trusted the Host header, so a forged localhost value bypassed the network restriction."
   },
   "severity": [
     {
