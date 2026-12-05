@@ -5,15 +5,15 @@ org: agentic-community
 author_kind: project_maintainers
 published: 2025-05-29
 added: 2026-10-28
-last_verified: '2026-11-16'
+last_verified: '2026-12-01'
 source_type: primary
 section: gateways_and_proxies
 kind: tool
 signals: [stars, contributors, active, security_policy]
 threats: [T1, T2, T12]
-stars: 1051
-contributors: 87
-pushed_at: '2026-11-15T22:08:28Z'
+stars: 1076
+contributors: 91
+pushed_at: '2026-12-01T18:59:38Z'
 archived: false
 license: Apache-2.0
 description: Gateway and registry that centralizes access to MCP servers with OAuth authentication through Keycloak or Entra ID, tool discovery and audit logging, with deployment guides for AWS.
