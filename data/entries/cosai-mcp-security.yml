@@ -1,11 +1,11 @@
 title: Model Context Protocol (MCP) Security
-url: https://www.coalitionforsecureai.org/wp-content/uploads/2026/03/model-context-protocol-security-1.pdf
+url: https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md
 author: 'CoSAI Workstream 4: Secure Design Patterns for Agentic Systems'
 org: Coalition for Secure AI, OASIS
 author_kind: standards_body
 published: '2026-01-08'
 added: '2026-10-28'
-last_verified: '2026-12-01'
+last_verified: '2026-12-05'
 source_type: primary
 section: research
 kind: taxonomy
@@ -13,4 +13,4 @@ start_here: true
 signals: [standards_body, cited_by_strong]
 description: CoSAI threat model for MCP deployments defining twelve threat categories (MCP-T1 to MCP-T12) mapped to controls such as agent identity, sandboxing and transport security; v2.0 (2026-08) covers the 2026-07-28 spec.
 sources:
-- https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md
+- https://www.coalitionforsecureai.org/wp-content/uploads/2026/03/model-context-protocol-security-1.pdf
