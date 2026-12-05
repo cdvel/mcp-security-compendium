@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.6.0",
+  "id": "GHSA-9c7f-cw7v-hw39",
+  "aliases": [],
+  "summary": "Cursor Desktop extension signature verification bypass",
+  "details": "### Summary\r\nIn affected Cursor versions, signature verification, when enabled, was not consistently enforced for extensions installed from outside the official marketplace.\r\n\r\n### Remediation\r\nUpdate to Cursor 3.32.25 or later.\r\n\r\n### Impact\r\nA malicious extension installed from outside the official marketplace could execute code with the user’s privileges despite signature verification being enabled.\r\n",
+  "published": "2026-12-04T16:16:23Z",
+  "modified": "2026-12-04T16:16:23Z",
+  "affected": [
+    {
+      "package": {
+        "name": "Cursor"
+      }
+    }
+  ],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/cursor/cursor/security/advisories/GHSA-9c7f-cw7v-hw39"
+    }
+  ],
+  "database_specific": {
+    "severity": "HIGH",
+    "source": "GitHub repository advisory (cursor/cursor); not in OSV",
+    "component": "clients_and_hosts",
+    "triage": "pending"
+  }
+}
