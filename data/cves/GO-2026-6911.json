@@ -69,7 +69,7 @@
     "review_status": "REVIEWED",
     "url": "https://pkg.go.dev/vuln/GO-2026-6911",
     "component": "clients_and_hosts",
-    "summary_short": "Client followed redirects to any host and sent OAuth tokens and custom headers along."
+    "summary_short": "Client followed untrusted redirects and under-checked SSE endpoints, risking leaks of tokens, headers and payloads."
   },
   "credits": [
     {
