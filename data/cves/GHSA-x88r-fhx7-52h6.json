@@ -220,8 +220,8 @@
     "github_reviewed_at": "2026-12-07T22:54:18Z",
     "nvd_published_at": "2026-12-07T21:17:51Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "User-management API checked only the Basic-auth username, letting anyone read or rewrite another user's scopes."
   },
   "severity": [
     {

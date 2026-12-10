@@ -56,8 +56,8 @@
     "github_reviewed_at": "2026-08-19T19:32:46Z",
     "nvd_published_at": null,
     "severity": "MODERATE",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Sent the SearXNG credentials embedded in its URL to clients in MCP log notifications and error responses."
   },
   "severity": [
     {

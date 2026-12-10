@@ -68,8 +68,8 @@
     "github_reviewed_at": "2026-12-08T16:32:18Z",
     "nvd_published_at": "2026-12-07T20:17:53Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "SSE mode bound to all network interfaces without authentication, letting anyone on the network call every tool."
   },
   "severity": [
     {

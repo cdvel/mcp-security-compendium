@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-12-01](https://img.shields.io/badge/entries_verified-2026--12--01-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 125 advisories · 56 malicious packages · CC BY 4.0
+62 entries · 128 advisories · 59 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (125)
+- [CVE tracker](#cve-tracker) (128)
 
 ## Start here
 
@@ -148,10 +148,12 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 125 advisories. The full list, and 56 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 128 advisories. The full list, and 59 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-7fcv-4hr6-54fw](https://osv.dev/vulnerability/GHSA-7fcv-4hr6-54fw) | CVE-2026-108391 | @mobilenext/mobile-mcp | Servers | high | 2026-12-08 | SSE mode bound to all network interfaces without authentication, letting anyone on the network call every tool. |
+| [GHSA-x88r-fhx7-52h6](https://osv.dev/vulnerability/GHSA-x88r-fhx7-52h6) | CVE-2026-62970 | nextcloud-mcp-server | Servers | high | 2026-12-07 | User-management API checked only the Basic-auth username, letting anyone read or rewrite another user's scopes. |
 | [GHSA-wfmg-598x-58c5](https://osv.dev/vulnerability/GHSA-wfmg-598x-58c5) | CVE-2026-141546 | kicad-mcp-pro | Servers | moderate | 2026-12-03 | Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root. |
 | [GHSA-r32g-3hfv-h4jj](https://osv.dev/vulnerability/GHSA-r32g-3hfv-h4jj) | CVE-2026-137188 | @pinepaper.studio/mcp-server | Servers | moderate | 2026-12-01 | URL-fetching tools did not check destinations or redirects, allowing server-side request forgery. |
 | [GHSA-5xhm-p3jx-2fmc](https://osv.dev/vulnerability/GHSA-5xhm-p3jx-2fmc) | CVE-2026-137187 | @zereight/mcp-gitlab | Servers | moderate | 2026-12-01 | The project allowlist was skipped for API paths without a recognised project ID, exposing other GitLab endpoints. |
@@ -170,8 +172,6 @@ The 20 newest of 125 advisories. The full list, and 56 malicious packages, are i
 | [GHSA-m932-63jc-4jqq](https://osv.dev/vulnerability/GHSA-m932-63jc-4jqq) | CVE-2026-130007 | github.com/reza-gholizade/k8s-mcp-server | Servers | high | 2026-11-19 | The default SSE transport had no authentication, letting any client invoke Kubernetes tools. |
 | [GHSA-qx49-fqc8-xw99](https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99) | CVE-2026-115563 | mcp | Clients and hosts | high | 2026-11-19 | The OAuth client let the MCP server choose where credentials were sent, leaking client secrets and authorization codes. |
 | [GHSA-q433-mp6c-8v4f](https://osv.dev/vulnerability/GHSA-q433-mp6c-8v4f) | CVE-2026-130008 | github.com/StacklokLabs/sqlite-mcp | Servers | high | 2026-11-19 | Read-only mode checked only for a leading SELECT, so statement chaining and ATTACH allowed database writes. |
-| [GHSA-4rj4-rcrq-gr92](https://osv.dev/vulnerability/GHSA-4rj4-rcrq-gr92) |  | safari-mcp | Servers | moderate | 2026-11-19 | Unescaped backslashes in tool arguments let attackers break out of JavaScript string literals and run code in the page. |
-| [GHSA-mx6p-3fg7-v6pj](https://osv.dev/vulnerability/GHSA-mx6p-3fg7-v6pj) | CVE-2026-77283 | obsidian-sync-mcp | Servers | high | 2026-11-19 | Missing Host and Origin validation let a public website drive the user's vault through DNS rebinding. |
 
 ---
 

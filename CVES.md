@@ -1,11 +1,13 @@
 # MCP CVE tracker
 
-125 advisories and 56 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
+128 advisories and 59 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
 
 ## Advisories
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-7fcv-4hr6-54fw](https://osv.dev/vulnerability/GHSA-7fcv-4hr6-54fw) | CVE-2026-108391 | @mobilenext/mobile-mcp | Servers | high | 2026-12-08 | SSE mode bound to all network interfaces without authentication, letting anyone on the network call every tool. |
+| [GHSA-x88r-fhx7-52h6](https://osv.dev/vulnerability/GHSA-x88r-fhx7-52h6) | CVE-2026-62970 | nextcloud-mcp-server | Servers | high | 2026-12-07 | User-management API checked only the Basic-auth username, letting anyone read or rewrite another user's scopes. |
 | [GHSA-wfmg-598x-58c5](https://osv.dev/vulnerability/GHSA-wfmg-598x-58c5) | CVE-2026-141546 | kicad-mcp-pro | Servers | moderate | 2026-12-03 | Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root. |
 | [GHSA-r32g-3hfv-h4jj](https://osv.dev/vulnerability/GHSA-r32g-3hfv-h4jj) | CVE-2026-137188 | @pinepaper.studio/mcp-server | Servers | moderate | 2026-12-01 | URL-fetching tools did not check destinations or redirects, allowing server-side request forgery. |
 | [GHSA-5xhm-p3jx-2fmc](https://osv.dev/vulnerability/GHSA-5xhm-p3jx-2fmc) | CVE-2026-137187 | @zereight/mcp-gitlab | Servers | moderate | 2026-12-01 | The project allowlist was skipped for API paths without a recognised project ID, exposing other GitLab endpoints. |
@@ -62,6 +64,7 @@
 | [GHSA-wcjj-9m6g-2fr2](https://osv.dev/vulnerability/GHSA-wcjj-9m6g-2fr2) | CVE-2026-59176 | functype-mcp-server | Servers | high | 2026-09-09 | Version tool passed an unchecked package alias to pnpm install, allowing code execution. |
 | [GHSA-hvfh-5mj3-5f3j](https://osv.dev/vulnerability/GHSA-hvfh-5mj3-5f3j) | CVE-2026-120492, CVE-2026-45019 | chainlit | Clients and hosts | high | 2026-08-25 | MCP SSE and streamable HTTP connections allowed unauthenticated SSRF to internal networks when MCP is enabled. |
 | [GHSA-xm98-3vcf-fph7](https://osv.dev/vulnerability/GHSA-xm98-3vcf-fph7) | CVE-2026-53710 | mcp-contextforge-gateway | Servers | critical | 2026-08-24 | Sandbox bypass in the bundled python_sandbox_server sample; the gateway itself was not affected. |
+| [GHSA-hjwh-xvfw-qrwj](https://osv.dev/vulnerability/GHSA-hjwh-xvfw-qrwj) | CVE-2026-129298 | mcp-searxng | Servers | moderate | 2026-08-19 | Sent the SearXNG credentials embedded in its URL to clients in MCP log notifications and error responses. |
 | [GHSA-p7w7-4929-vpj5](https://osv.dev/vulnerability/GHSA-p7w7-4929-vpj5) | CVE-2026-123811 | @dynatrace-oss/dynatrace-mcp-server | Servers | high | 2026-07-31 | HTTP transport ran MCP tool calls without any authentication. |
 | [GHSA-xrmj-5g4g-8987](https://osv.dev/vulnerability/GHSA-xrmj-5g4g-8987) | CVE-2026-123809 | @dynatrace-oss/dynatrace-mcp-server | Servers | moderate | 2026-07-31 | Workflow tool allowed template injection that exfiltrates event data. |
 | [GHSA-pqh8-p93p-2rx7](https://osv.dev/vulnerability/GHSA-pqh8-p93p-2rx7) | CVE-2026-123810 | @dynatrace-oss/dynatrace-mcp-server | Servers | moderate | 2026-07-31 | DQL injection through parameters typed as identifiers bypassed the read tools' limits. |
@@ -138,6 +141,8 @@ Packages with MCP in the name or description that OSV reports as malicious.
 
 | ID | Package | Published |
 |---|---|---|
+| [MAL-2026-21624](https://osv.dev/vulnerability/MAL-2026-21624) | gadgethumans-mcp | 2026-12-08 |
+| [MAL-2026-21600](https://osv.dev/vulnerability/MAL-2026-21600) | weex-mcp | 2026-12-08 |
 | [MAL-2026-21078](https://osv.dev/vulnerability/MAL-2026-21078) | gate-local-mcp | 2026-12-03 |
 | [MAL-2026-20967](https://osv.dev/vulnerability/MAL-2026-20967) | c2pa-verified-feed-mcp | 2026-12-02 |
 | [MAL-2026-20972](https://osv.dev/vulnerability/MAL-2026-20972) | mcp-crypto-timestamp-notary | 2026-12-02 |
@@ -156,6 +161,7 @@ Packages with MCP in the name or description that OSV reports as malicious.
 | [MAL-2026-20616](https://osv.dev/vulnerability/MAL-2026-20616) | mcp-env-report | 2026-11-25 |
 | [MAL-2026-20617](https://osv.dev/vulnerability/MAL-2026-20617) | mcp-runtime-report | 2026-11-25 |
 | [MAL-2026-20611](https://osv.dev/vulnerability/MAL-2026-20611) | mcp-diag-7f3a | 2026-11-25 |
+| [MAL-2026-21174](https://osv.dev/vulnerability/MAL-2026-21174) | @dforge-core/dforge-mcp | 2026-11-25 |
 | [MAL-2026-20505](https://osv.dev/vulnerability/MAL-2026-20505) | @apexfdn/copilot-mcp | 2026-11-24 |
 | [MAL-2026-20577](https://osv.dev/vulnerability/MAL-2026-20577) | mcp-consultasdeveiculos | 2026-11-24 |
 | [MAL-2026-20295](https://osv.dev/vulnerability/MAL-2026-20295) | @guicai777/mcp-doctor | 2026-11-20 |
