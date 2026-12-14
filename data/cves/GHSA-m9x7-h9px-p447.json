@@ -59,8 +59,8 @@
     "github_reviewed_at": "2026-12-09T22:41:41Z",
     "nvd_published_at": null,
     "severity": "CRITICAL",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "An unconstrained file name was interpolated into shell commands, allowing remote command execution in the CI runner."
   },
   "severity": [
     {

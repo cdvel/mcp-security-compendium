@@ -65,8 +65,8 @@
     "github_reviewed_at": "2026-12-11T22:26:20Z",
     "nvd_published_at": "2026-12-09T23:17:24Z",
     "severity": "CRITICAL",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "The Host and Origin check was bypassable by non-browser clients, exposing the unauthenticated remote transport and its tools."
   },
   "severity": [
     {

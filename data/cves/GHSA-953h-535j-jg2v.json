@@ -69,7 +69,7 @@
     "nvd_published_at": null,
     "severity": "MODERATE",
     "component": "gateways_and_proxies",
-    "triage": "pending"
+    "summary_short": "Session resume skipped the embedded subject check and the default seed made session IDs forgeable, allowing session hijacking."
   },
   "severity": [
     {

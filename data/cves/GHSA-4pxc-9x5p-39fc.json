@@ -63,8 +63,8 @@
     "github_reviewed_at": "2026-12-11T22:23:03Z",
     "nvd_published_at": "2026-12-09T23:17:24Z",
     "severity": "HIGH",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Tool output and file path parameters were unvalidated, allowing arbitrary file writes and reads outside the intended directory."
   },
   "severity": [
     {

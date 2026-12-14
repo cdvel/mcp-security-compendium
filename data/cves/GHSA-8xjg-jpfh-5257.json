@@ -56,8 +56,8 @@
     "github_reviewed_at": "2026-12-09T22:25:44Z",
     "nvd_published_at": null,
     "severity": "MODERATE",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Destructive pipeline tools lacked destructiveHint annotations, so clients could run them without confirmation."
   },
   "severity": [
     {

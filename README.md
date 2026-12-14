@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-12-01](https://img.shields.io/badge/entries_verified-2026--12--01-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 128 advisories · 59 malicious packages · CC BY 4.0
+62 entries · 136 advisories · 64 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (128)
+- [CVE tracker](#cve-tracker) (136)
 
 ## Start here
 
@@ -148,10 +148,17 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 128 advisories. The full list, and 59 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 136 advisories. The full list, and 64 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-xv5j-cwgj-22r4](https://osv.dev/vulnerability/GHSA-xv5j-cwgj-22r4) | CVE-2026-95858 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-11 | The Host and Origin check was bypassable by non-browser clients, exposing the unauthenticated remote transport and its tools. |
+| [GHSA-4pxc-9x5p-39fc](https://osv.dev/vulnerability/GHSA-4pxc-9x5p-39fc) | CVE-2026-95857 | @circleci/mcp-server-circleci | Servers | high | 2026-12-11 | Tool output and file path parameters were unvalidated, allowing arbitrary file writes and reads outside the intended directory. |
+| [GHSA-6vhf-4wcm-2r83](https://osv.dev/vulnerability/GHSA-6vhf-4wcm-2r83) | CVE-2026-87003 | github.com/zzet/gortex | Servers | moderate | 2026-12-11 | Symlinked files outside the repository were indexed and returned verbatim by the search_text tool, disclosing arbitrary local files. |
+| [GHSA-hvvp-67p3-j379](https://osv.dev/vulnerability/GHSA-hvvp-67p3-j379) | CVE-2026-67532 | @frontmcp/auth, @frontmcp/sdk | Servers | high | 2026-12-11 | Transparent-mode JWT verification trusted the token's own issuer and skipped audience checks, bypassing authentication. |
+| [GHSA-m9x7-h9px-p447](https://osv.dev/vulnerability/GHSA-m9x7-h9px-p447) | CVE-2026-95856 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-09 | An unconstrained file name was interpolated into shell commands, allowing remote command execution in the CI runner. |
+| [GHSA-jwj7-74jh-p5c4](https://osv.dev/vulnerability/GHSA-jwj7-74jh-p5c4) | CVE-2026-95855 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-09 | Missing Host and Origin validation allowed DNS rebinding to invoke tools with the server-held access token. |
+| [GHSA-8xjg-jpfh-5257](https://osv.dev/vulnerability/GHSA-8xjg-jpfh-5257) | CVE-2026-95854 | @circleci/mcp-server-circleci | Servers | moderate | 2026-12-09 | Destructive pipeline tools lacked destructiveHint annotations, so clients could run them without confirmation. |
 | [GHSA-7fcv-4hr6-54fw](https://osv.dev/vulnerability/GHSA-7fcv-4hr6-54fw) | CVE-2026-108391 | @mobilenext/mobile-mcp | Servers | high | 2026-12-08 | SSE mode bound to all network interfaces without authentication, letting anyone on the network call every tool. |
 | [GHSA-x88r-fhx7-52h6](https://osv.dev/vulnerability/GHSA-x88r-fhx7-52h6) | CVE-2026-62970 | nextcloud-mcp-server | Servers | high | 2026-12-07 | User-management API checked only the Basic-auth username, letting anyone read or rewrite another user's scopes. |
 | [GHSA-wfmg-598x-58c5](https://osv.dev/vulnerability/GHSA-wfmg-598x-58c5) | CVE-2026-141546 | kicad-mcp-pro | Servers | moderate | 2026-12-03 | Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root. |
@@ -165,13 +172,6 @@ The 20 newest of 128 advisories. The full list, and 59 malicious packages, are i
 | [GHSA-mf4q-589h-8gwx](https://osv.dev/vulnerability/GHSA-mf4q-589h-8gwx) | CVE-2026-137184 | @imrrd/powershell-mcp, powershell-mcp | Servers | high | 2026-11-30 | Remote management credentials were passed on the PowerShell command line, exposing them to local process monitoring. |
 | [GHSA-f8rf-rcrx-h6r9](https://osv.dev/vulnerability/GHSA-f8rf-rcrx-h6r9) | CVE-2026-137189 | jupyter-mcp-server | Servers | critical | 2026-11-30 | Management routes trusted the Host header, so a forged localhost value bypassed the network restriction. |
 | [GHSA-qwwm-vrm9-4mw8](https://osv.dev/vulnerability/GHSA-qwwm-vrm9-4mw8) | CVE-2026-129995 | mcp-ssh-manager | Servers | high | 2026-11-30 | Backup tool arguments were concatenated into shell commands without escaping, allowing remote code execution on SSH targets. |
-| [GHSA-4jx9-2fwj-pg4j](https://osv.dev/vulnerability/GHSA-4jx9-2fwj-pg4j) | CVE-2026-77383 | mcp-ssh-manager | Servers | high | 2026-11-30 | Database tool arguments were interpolated into shell commands, allowing command execution on SSH targets, even in read-only mode. |
-| [GHSA-c4hm-4h84-2cf3](https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3) | CVE-2026-59726 | ruflo | Servers | critical | 2026-11-24 | The bridge's unauthenticated MCP endpoint, exposed by default Docker Compose settings, allowed remote command execution. |
-| [GHSA-9x8x-crjq-g64h](https://osv.dev/vulnerability/GHSA-9x8x-crjq-g64h) | CVE-2026-77359 | jupyter-mcp-server | Servers | critical | 2026-11-20 | Management routes lacked Host and Origin validation, so DNS rebinding let websites hijack the Jupyter backend. |
-| [GHSA-24pw-rf5p-mgp7](https://osv.dev/vulnerability/GHSA-24pw-rf5p-mgp7) | CVE-2026-77318 | jupyter-mcp-server | Servers | high | 2026-11-20 | Management routes on the HTTP transport skipped token authentication, letting unauthenticated callers redirect the Jupyter backend. |
-| [GHSA-m932-63jc-4jqq](https://osv.dev/vulnerability/GHSA-m932-63jc-4jqq) | CVE-2026-130007 | github.com/reza-gholizade/k8s-mcp-server | Servers | high | 2026-11-19 | The default SSE transport had no authentication, letting any client invoke Kubernetes tools. |
-| [GHSA-qx49-fqc8-xw99](https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99) | CVE-2026-115563 | mcp | Clients and hosts | high | 2026-11-19 | The OAuth client let the MCP server choose where credentials were sent, leaking client secrets and authorization codes. |
-| [GHSA-q433-mp6c-8v4f](https://osv.dev/vulnerability/GHSA-q433-mp6c-8v4f) | CVE-2026-130008 | github.com/StacklokLabs/sqlite-mcp | Servers | high | 2026-11-19 | Read-only mode checked only for a leading SELECT, so statement chaining and ATTACH allowed database writes. |
 
 ---
 
