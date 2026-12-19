@@ -1,11 +1,18 @@
 # MCP CVE tracker
 
-128 advisories and 59 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
+136 advisories and 64 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
 
 ## Advisories
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-xv5j-cwgj-22r4](https://osv.dev/vulnerability/GHSA-xv5j-cwgj-22r4) | CVE-2026-95858 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-11 | The Host and Origin check was bypassable by non-browser clients, exposing the unauthenticated remote transport and its tools. |
+| [GHSA-4pxc-9x5p-39fc](https://osv.dev/vulnerability/GHSA-4pxc-9x5p-39fc) | CVE-2026-95857 | @circleci/mcp-server-circleci | Servers | high | 2026-12-11 | Tool output and file path parameters were unvalidated, allowing arbitrary file writes and reads outside the intended directory. |
+| [GHSA-6vhf-4wcm-2r83](https://osv.dev/vulnerability/GHSA-6vhf-4wcm-2r83) | CVE-2026-87003 | github.com/zzet/gortex | Servers | moderate | 2026-12-11 | Symlinked files outside the repository were indexed and returned verbatim by the search_text tool, disclosing arbitrary local files. |
+| [GHSA-hvvp-67p3-j379](https://osv.dev/vulnerability/GHSA-hvvp-67p3-j379) | CVE-2026-67532 | @frontmcp/auth, @frontmcp/sdk | Servers | high | 2026-12-11 | Transparent-mode JWT verification trusted the token's own issuer and skipped audience checks, bypassing authentication. |
+| [GHSA-m9x7-h9px-p447](https://osv.dev/vulnerability/GHSA-m9x7-h9px-p447) | CVE-2026-95856 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-09 | An unconstrained file name was interpolated into shell commands, allowing remote command execution in the CI runner. |
+| [GHSA-jwj7-74jh-p5c4](https://osv.dev/vulnerability/GHSA-jwj7-74jh-p5c4) | CVE-2026-95855 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-09 | Missing Host and Origin validation allowed DNS rebinding to invoke tools with the server-held access token. |
+| [GHSA-8xjg-jpfh-5257](https://osv.dev/vulnerability/GHSA-8xjg-jpfh-5257) | CVE-2026-95854 | @circleci/mcp-server-circleci | Servers | moderate | 2026-12-09 | Destructive pipeline tools lacked destructiveHint annotations, so clients could run them without confirmation. |
 | [GHSA-7fcv-4hr6-54fw](https://osv.dev/vulnerability/GHSA-7fcv-4hr6-54fw) | CVE-2026-108391 | @mobilenext/mobile-mcp | Servers | high | 2026-12-08 | SSE mode bound to all network interfaces without authentication, letting anyone on the network call every tool. |
 | [GHSA-x88r-fhx7-52h6](https://osv.dev/vulnerability/GHSA-x88r-fhx7-52h6) | CVE-2026-62970 | nextcloud-mcp-server | Servers | high | 2026-12-07 | User-management API checked only the Basic-auth username, letting anyone read or rewrite another user's scopes. |
 | [GHSA-wfmg-598x-58c5](https://osv.dev/vulnerability/GHSA-wfmg-598x-58c5) | CVE-2026-141546 | kicad-mcp-pro | Servers | moderate | 2026-12-03 | Export tools joined unvalidated arguments into output paths, allowing writes outside the workspace root. |
@@ -55,6 +62,7 @@
 | [GHSA-jwc4-922r-f2rw](https://osv.dev/vulnerability/GHSA-jwc4-922r-f2rw) | CVE-2026-106764 | @rog0x/mcp-git-tools | Servers | high | 2026-10-23 | Arbitrary code execution through base branch resolution. |
 | [RUSTSEC-2026-0457](https://osv.dev/vulnerability/RUSTSEC-2026-0457) |  | rmcp | Clients and hosts |  | 2026-10-22 | OAuth client SSRF filter checked host strings, not resolved addresses. |
 | [RUSTSEC-2026-0461](https://osv.dev/vulnerability/RUSTSEC-2026-0461) |  | rmcp | Servers |  | 2026-10-20 | Server transport cached tool lookups without limit, including unknown tool names. |
+| [GHSA-953h-535j-jg2v](https://osv.dev/vulnerability/GHSA-953h-535j-jg2v) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies | moderate | 2026-10-19 | Session resume skipped the embedded subject check and the default seed made session IDs forgeable, allowing session hijacking. |
 | [GHSA-84m7-p3x7-pcfv](https://osv.dev/vulnerability/GHSA-84m7-p3x7-pcfv) | CVE-2026-59951 | mcp | Servers | moderate | 2026-10-15 | Streamable HTTP transport accumulated sessions without limit, exhausting resources. |
 | [GHSA-w794-rj3p-xv45](https://osv.dev/vulnerability/GHSA-w794-rj3p-xv45) | CVE-2026-105697 | langflow, langflow-base, lfx | Clients and hosts | critical | 2026-10-07 | Arbitrary command in an MCP stdio server configuration led to code execution. |
 | [GHSA-6qxp-vccf-f47h](https://osv.dev/vulnerability/GHSA-6qxp-vccf-f47h) | CVE-2026-104850 | @modelcontextprotocol/client, @modelcontextprotocol/sdk | Clients and hosts | high | 2026-10-06 | OAuth client could send credentials to an authorization server chosen by the MCP server. |
@@ -141,9 +149,14 @@ Packages with MCP in the name or description that OSV reports as malicious.
 
 | ID | Package | Published |
 |---|---|---|
+| [MAL-2026-21794](https://osv.dev/vulnerability/MAL-2026-21794) | @zebbern/hacktricks-mcp | 2026-12-12 |
+| [MAL-2026-21757](https://osv.dev/vulnerability/MAL-2026-21757) | @rootenterprise/rootrename | 2026-12-10 |
+| [MAL-2026-21763](https://osv.dev/vulnerability/MAL-2026-21763) | rootrename | 2026-12-10 |
+| [MAL-2026-21771](https://osv.dev/vulnerability/MAL-2026-21771) | zotero-mcp-server | 2026-12-10 |
 | [MAL-2026-21624](https://osv.dev/vulnerability/MAL-2026-21624) | gadgethumans-mcp | 2026-12-08 |
 | [MAL-2026-21600](https://osv.dev/vulnerability/MAL-2026-21600) | weex-mcp | 2026-12-08 |
 | [MAL-2026-21078](https://osv.dev/vulnerability/MAL-2026-21078) | gate-local-mcp | 2026-12-03 |
+| [MAL-2026-20965](https://osv.dev/vulnerability/MAL-2026-20965) | @csc-protocol/token-saver | 2026-12-02 |
 | [MAL-2026-20967](https://osv.dev/vulnerability/MAL-2026-20967) | c2pa-verified-feed-mcp | 2026-12-02 |
 | [MAL-2026-20972](https://osv.dev/vulnerability/MAL-2026-20972) | mcp-crypto-timestamp-notary | 2026-12-02 |
 | [MAL-2026-20973](https://osv.dev/vulnerability/MAL-2026-20973) | mcp-deterministic-simplex-solver | 2026-12-02 |
