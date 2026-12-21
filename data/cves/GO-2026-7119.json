@@ -65,7 +65,7 @@
     "review_status": "REVIEWED",
     "url": "https://pkg.go.dev/vuln/GO-2026-7119",
     "component": "gateways_and_proxies",
-    "triage": "pending"
+    "summary_short": "CEL evaluation errors were skipped instead of denying, letting crafted requests bypass deny rules and call restricted tools."
   },
   "credits": [
     {

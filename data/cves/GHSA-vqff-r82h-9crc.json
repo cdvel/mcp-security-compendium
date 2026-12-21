@@ -64,8 +64,8 @@
     "github_reviewed_at": "2026-10-16T19:23:48Z",
     "nvd_published_at": "2026-11-03T21:17:43Z",
     "severity": "LOW",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "DataStore table UI skipped origin checks on incoming messages and posted to any origin, allowing spoofed data."
   },
   "severity": [
     {

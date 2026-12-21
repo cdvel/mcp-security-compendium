@@ -66,8 +66,8 @@
     "github_reviewed_at": "2026-06-18T14:25:17Z",
     "nvd_published_at": "2026-09-15T11:17:10Z",
     "severity": "HIGH",
-    "component": "clients_and_hosts",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Basic and OAuth policies in the MCP security helper accepted any non-empty Authorization header without validation."
   },
   "severity": [
     {

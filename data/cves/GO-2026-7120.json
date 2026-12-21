@@ -73,7 +73,7 @@
     "review_status": "REVIEWED",
     "url": "https://pkg.go.dev/vuln/GO-2026-7120",
     "component": "gateways_and_proxies",
-    "triage": "pending"
+    "summary_short": "Unverified JWT claims were trusted for authorization when OAuth was not configured, allowing forged tokens to bypass rules."
   },
   "credits": [
     {

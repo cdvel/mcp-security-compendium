@@ -125,8 +125,8 @@
   "database_specific": {
     "review_status": "REVIEWED",
     "url": "https://pkg.go.dev/vuln/GO-2026-7145",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Destructive actions such as token rotation and group transfer ran without requiring user confirmation."
   },
   "credits": [
     {

@@ -700,8 +700,8 @@
     "github_reviewed_at": "2026-06-18T13:52:40Z",
     "nvd_published_at": "2026-09-15T11:17:10Z",
     "severity": "HIGH",
-    "component": "clients_and_hosts",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Legacy SSE transport skipped Host and Origin checks, allowing DNS rebinding to list and call registered tools."
   },
   "severity": [
     {

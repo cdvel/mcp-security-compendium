@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-12-01](https://img.shields.io/badge/entries_verified-2026--12--01-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 136 advisories · 64 malicious packages · CC BY 4.0
+62 entries · 145 advisories · 68 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (136)
+- [CVE tracker](#cve-tracker) (145)
 
 ## Start here
 
@@ -148,10 +148,15 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 136 advisories. The full list, and 64 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 145 advisories. The full list, and 68 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GO-2026-7119](https://osv.dev/vulnerability/GO-2026-7119) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies |  | 2026-12-16 | CEL evaluation errors were skipped instead of denying, letting crafted requests bypass deny rules and call restricted tools. |
+| [GO-2026-7120](https://osv.dev/vulnerability/GO-2026-7120) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies |  | 2026-12-16 | Unverified JWT claims were trusted for authorization when OAuth was not configured, allowing forged tokens to bypass rules. |
+| [GO-2026-7143](https://osv.dev/vulnerability/GO-2026-7143) |  | github.com/jmrplens/gitlab-mcp-server, github.com/jmrplens/gitlab-mcp-server/v2 | Servers |  | 2026-12-16 | HTTP mode accepted a per-request GitLab URL without blocking internal hosts, allowing server-side request forgery. |
+| [GO-2026-7144](https://osv.dev/vulnerability/GO-2026-7144) |  | github.com/jmrplens/gitlab-mcp-server, github.com/jmrplens/gitlab-mcp-server/v2, github.com/jmrplens/gitlab-mcp-server/v3 | Servers |  | 2026-12-16 | Tool arguments with dot segments in API request paths redirected requests to unintended GitLab endpoints. |
+| [GO-2026-7145](https://osv.dev/vulnerability/GO-2026-7145) |  | github.com/jmrplens/gitlab-mcp-server, github.com/jmrplens/gitlab-mcp-server/v2, github.com/jmrplens/gitlab-mcp-server/v3 | Servers |  | 2026-12-16 | Destructive actions such as token rotation and group transfer ran without requiring user confirmation. |
 | [GHSA-xv5j-cwgj-22r4](https://osv.dev/vulnerability/GHSA-xv5j-cwgj-22r4) | CVE-2026-95858 | @circleci/mcp-server-circleci | Servers | critical | 2026-12-11 | The Host and Origin check was bypassable by non-browser clients, exposing the unauthenticated remote transport and its tools. |
 | [GHSA-4pxc-9x5p-39fc](https://osv.dev/vulnerability/GHSA-4pxc-9x5p-39fc) | CVE-2026-95857 | @circleci/mcp-server-circleci | Servers | high | 2026-12-11 | Tool output and file path parameters were unvalidated, allowing arbitrary file writes and reads outside the intended directory. |
 | [GHSA-6vhf-4wcm-2r83](https://osv.dev/vulnerability/GHSA-6vhf-4wcm-2r83) | CVE-2026-87003 | github.com/zzet/gortex | Servers | moderate | 2026-12-11 | Symlinked files outside the repository were indexed and returned verbatim by the search_text tool, disclosing arbitrary local files. |
@@ -167,11 +172,6 @@ The 20 newest of 136 advisories. The full list, and 64 malicious packages, are i
 | [GHSA-cjhf-76h2-4hwg](https://osv.dev/vulnerability/GHSA-cjhf-76h2-4hwg) | CVE-2026-114499 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | Unbounded backtracking in ignore-pattern matching let a malicious repository stall indexing. |
 | [GHSA-r2qv-x3rg-p49m](https://osv.dev/vulnerability/GHSA-r2qv-x3rg-p49m) | CVE-2026-114497 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A UI route skipped the process ownership check on Windows, allowing termination of other processes. |
 | [GHSA-2vj2-hwgx-6f23](https://osv.dev/vulnerability/GHSA-2vj2-hwgx-6f23) | CVE-2026-114496 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A leading dash in a branch argument was passed to git as an option, allowing arbitrary file writes. |
-| [GHSA-8xwq-xv2x-853r](https://osv.dev/vulnerability/GHSA-8xwq-xv2x-853r) | CVE-2026-114495 | codebase-memory-mcp | Servers | high | 2026-12-01 | A truncated size during artifact import caused a heap overflow when indexing a malicious repository. |
-| [GHSA-vpgh-g3jg-ggx9](https://osv.dev/vulnerability/GHSA-vpgh-g3jg-ggx9) | CVE-2026-114494 | codebase-memory-mcp | Servers | high | 2026-12-01 | Unbounded query projections overflowed stack arrays, allowing a crash or memory corruption. |
-| [GHSA-mf4q-589h-8gwx](https://osv.dev/vulnerability/GHSA-mf4q-589h-8gwx) | CVE-2026-137184 | @imrrd/powershell-mcp, powershell-mcp | Servers | high | 2026-11-30 | Remote management credentials were passed on the PowerShell command line, exposing them to local process monitoring. |
-| [GHSA-f8rf-rcrx-h6r9](https://osv.dev/vulnerability/GHSA-f8rf-rcrx-h6r9) | CVE-2026-137189 | jupyter-mcp-server | Servers | critical | 2026-11-30 | Management routes trusted the Host header, so a forged localhost value bypassed the network restriction. |
-| [GHSA-qwwm-vrm9-4mw8](https://osv.dev/vulnerability/GHSA-qwwm-vrm9-4mw8) | CVE-2026-129995 | mcp-ssh-manager | Servers | high | 2026-11-30 | Backup tool arguments were concatenated into shell commands without escaping, allowing remote code execution on SSH targets. |
 
 ---
 

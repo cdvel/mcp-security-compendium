@@ -95,8 +95,8 @@
   "database_specific": {
     "review_status": "REVIEWED",
     "url": "https://pkg.go.dev/vuln/GO-2026-7143",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "HTTP mode accepted a per-request GitLab URL without blocking internal hosts, allowing server-side request forgery."
   },
   "credits": [
     {

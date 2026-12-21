@@ -66,8 +66,8 @@
     "github_reviewed_at": "2026-06-18T14:26:48Z",
     "nvd_published_at": "2026-09-15T11:17:11Z",
     "severity": "CRITICAL",
-    "component": "clients_and_hosts",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "HTTP transport had no authentication and listened on all interfaces, letting any client call tools."
   },
   "severity": [
     {

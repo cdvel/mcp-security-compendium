@@ -163,8 +163,8 @@
   "database_specific": {
     "review_status": "REVIEWED",
     "url": "https://pkg.go.dev/vuln/GO-2026-7144",
-    "component": "",
-    "triage": "pending"
+    "component": "servers",
+    "summary_short": "Tool arguments with dot segments in API request paths redirected requests to unintended GitLab endpoints."
   },
   "credits": [
     {
