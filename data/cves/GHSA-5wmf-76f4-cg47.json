@@ -60,7 +60,7 @@
     "nvd_published_at": "2026-09-24T15:17:23Z",
     "severity": "HIGH",
     "component": "gateways_and_proxies",
-    "triage": "pending"
+    "summary_short": "OAuth authorization-server metadata fetching allowed blind server-side request forgery."
   },
   "severity": [
     {

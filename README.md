@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-12-01](https://img.shields.io/badge/entries_verified-2026--12--01-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 145 advisories · 68 malicious packages · CC BY 4.0
+62 entries · 149 advisories · 75 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (145)
+- [CVE tracker](#cve-tracker) (149)
 
 ## Start here
 
@@ -148,10 +148,11 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 145 advisories. The full list, and 68 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 149 advisories. The full list, and 75 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-56qh-7rgp-wfgr](https://osv.dev/vulnerability/GHSA-56qh-7rgp-wfgr) | CVE-2026-85735 | mcp-shell-server | Servers | high | 2026-12-22 | Incomplete git config denylist let allowlisted git run arbitrary commands through unfiltered -c keys. |
 | [GO-2026-7119](https://osv.dev/vulnerability/GO-2026-7119) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies |  | 2026-12-16 | CEL evaluation errors were skipped instead of denying, letting crafted requests bypass deny rules and call restricted tools. |
 | [GO-2026-7120](https://osv.dev/vulnerability/GO-2026-7120) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies |  | 2026-12-16 | Unverified JWT claims were trusted for authorization when OAuth was not configured, allowing forged tokens to bypass rules. |
 | [GO-2026-7143](https://osv.dev/vulnerability/GO-2026-7143) |  | github.com/jmrplens/gitlab-mcp-server, github.com/jmrplens/gitlab-mcp-server/v2 | Servers |  | 2026-12-16 | HTTP mode accepted a per-request GitLab URL without blocking internal hosts, allowing server-side request forgery. |
@@ -171,7 +172,6 @@ The 20 newest of 145 advisories. The full list, and 68 malicious packages, are i
 | [GHSA-5xhm-p3jx-2fmc](https://osv.dev/vulnerability/GHSA-5xhm-p3jx-2fmc) | CVE-2026-137187 | @zereight/mcp-gitlab | Servers | moderate | 2026-12-01 | The project allowlist was skipped for API paths without a recognised project ID, exposing other GitLab endpoints. |
 | [GHSA-cjhf-76h2-4hwg](https://osv.dev/vulnerability/GHSA-cjhf-76h2-4hwg) | CVE-2026-114499 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | Unbounded backtracking in ignore-pattern matching let a malicious repository stall indexing. |
 | [GHSA-r2qv-x3rg-p49m](https://osv.dev/vulnerability/GHSA-r2qv-x3rg-p49m) | CVE-2026-114497 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A UI route skipped the process ownership check on Windows, allowing termination of other processes. |
-| [GHSA-2vj2-hwgx-6f23](https://osv.dev/vulnerability/GHSA-2vj2-hwgx-6f23) | CVE-2026-114496 | codebase-memory-mcp | Servers | moderate | 2026-12-01 | A leading dash in a branch argument was passed to git as an option, allowing arbitrary file writes. |
 
 ---
 

@@ -1,11 +1,12 @@
 # MCP CVE tracker
 
-145 advisories and 68 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
+149 advisories and 75 malicious packages that touch MCP, newest first, stored as [OSV](https://ossf.github.io/osv-schema/) records in `data/cves/`. Which advisories are in scope is in [CONTRIBUTING.md](CONTRIBUTING.md#cve-tracker); excluded ones are in `data/cve-exclusions.json`. Back to the [compendium](README.md).
 
 ## Advisories
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|
+| [GHSA-56qh-7rgp-wfgr](https://osv.dev/vulnerability/GHSA-56qh-7rgp-wfgr) | CVE-2026-85735 | mcp-shell-server | Servers | high | 2026-12-22 | Incomplete git config denylist let allowlisted git run arbitrary commands through unfiltered -c keys. |
 | [GO-2026-7119](https://osv.dev/vulnerability/GO-2026-7119) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies |  | 2026-12-16 | CEL evaluation errors were skipped instead of denying, letting crafted requests bypass deny rules and call restricted tools. |
 | [GO-2026-7120](https://osv.dev/vulnerability/GO-2026-7120) |  | github.com/envoyproxy/ai-gateway | Gateways and proxies |  | 2026-12-16 | Unverified JWT claims were trusted for authorization when OAuth was not configured, allowing forged tokens to bypass rules. |
 | [GO-2026-7143](https://osv.dev/vulnerability/GO-2026-7143) |  | github.com/jmrplens/gitlab-mcp-server, github.com/jmrplens/gitlab-mcp-server/v2 | Servers |  | 2026-12-16 | HTTP mode accepted a per-request GitLab URL without blocking internal hosts, allowing server-side request forgery. |
@@ -73,6 +74,9 @@
 | [GHSA-w794-rj3p-xv45](https://osv.dev/vulnerability/GHSA-w794-rj3p-xv45) | CVE-2026-105697 | langflow, langflow-base, lfx | Clients and hosts | critical | 2026-10-07 | Arbitrary command in an MCP stdio server configuration led to code execution. |
 | [GHSA-6qxp-vccf-f47h](https://osv.dev/vulnerability/GHSA-6qxp-vccf-f47h) | CVE-2026-104850 | @modelcontextprotocol/client, @modelcontextprotocol/sdk | Clients and hosts | high | 2026-10-06 | OAuth client could send credentials to an authorization server chosen by the MCP server. |
 | [GHSA-c9xm-49cp-xcr9](https://osv.dev/vulnerability/GHSA-c9xm-49cp-xcr9) |  | rmcp | Clients and hosts | moderate | 2026-10-02 | OAuth client fetched server-supplied resource_metadata URLs without origin or private-network checks. |
+| [GHSA-4gh6-j99c-x6g2](https://osv.dev/vulnerability/GHSA-4gh6-j99c-x6g2) | CVE-2026-52001 | mcp-remote | Gateways and proxies | high | 2026-09-24 | SSE transport's token-attaching fetch wrapper could expose bearer tokens to unintended origins. |
+| [GHSA-5wmf-76f4-cg47](https://osv.dev/vulnerability/GHSA-5wmf-76f4-cg47) | CVE-2026-51995 | mcp-remote | Gateways and proxies | high | 2026-09-24 | OAuth authorization-server metadata fetching allowed blind server-side request forgery. |
+| [GHSA-8rrr-xx35-4q6h](https://osv.dev/vulnerability/GHSA-8rrr-xx35-4q6h) | CVE-2026-51994 | mcp-remote | Gateways and proxies | critical | 2026-09-24 | Unvalidated resource_metadata URL from a server's WWW-Authenticate header allowed server-side request forgery. |
 | [GHSA-qg2g-g9w3-m5h8](https://osv.dev/vulnerability/GHSA-qg2g-g9w3-m5h8) | CVE-2026-58197 | github.com/stacklok/toolhive | Clients and hosts | high | 2026-09-18 | Containerized MCP servers could reach host services through host.docker.internal. |
 | [GHSA-33f5-2c5q-wgwj](https://osv.dev/vulnerability/GHSA-33f5-2c5q-wgwj) | CVE-2026-63127 | rmcp | Clients and hosts | high | 2026-09-16 | OAuth client did not validate the resource field in protected resource metadata. |
 | [GHSA-wcjj-9m6g-2fr2](https://osv.dev/vulnerability/GHSA-wcjj-9m6g-2fr2) | CVE-2026-59176 | functype-mcp-server | Servers | high | 2026-09-09 | Version tool passed an unchecked package alias to pnpm install, allowing code execution. |
@@ -158,6 +162,12 @@ Packages with MCP in the name or description that OSV reports as malicious.
 
 | ID | Package | Published |
 |---|---|---|
+| [MAL-2026-22350](https://osv.dev/vulnerability/MAL-2026-22350) | bitget-wallet-mcp | 2026-12-25 |
+| [MAL-2026-22257](https://osv.dev/vulnerability/MAL-2026-22257) | chroe-devtools-mcp | 2026-12-22 |
+| [MAL-2026-22260](https://osv.dev/vulnerability/MAL-2026-22260) | chrome-dvtools-mcp | 2026-12-22 |
+| [MAL-2026-22261](https://osv.dev/vulnerability/MAL-2026-22261) | chrrome-devtools-mcp | 2026-12-22 |
+| [MAL-2026-22263](https://osv.dev/vulnerability/MAL-2026-22263) | hrome-devtools-mcp | 2026-12-22 |
+| [MAL-2026-22259](https://osv.dev/vulnerability/MAL-2026-22259) | chrome-devtoosl-mcp | 2026-12-22 |
 | [MAL-2026-22079](https://osv.dev/vulnerability/MAL-2026-22079) | lighter-points-mcp | 2026-12-19 |
 | [MAL-2026-22035](https://osv.dev/vulnerability/MAL-2026-22035) | tencent-pcmgr-mcp | 2026-12-18 |
 | [MAL-2026-21947](https://osv.dev/vulnerability/MAL-2026-21947) | @reachdog/mcp | 2026-12-16 |
@@ -170,6 +180,7 @@ Packages with MCP in the name or description that OSV reports as malicious.
 | [MAL-2026-21600](https://osv.dev/vulnerability/MAL-2026-21600) | weex-mcp | 2026-12-08 |
 | [MAL-2026-21078](https://osv.dev/vulnerability/MAL-2026-21078) | gate-local-mcp | 2026-12-03 |
 | [MAL-2026-20965](https://osv.dev/vulnerability/MAL-2026-20965) | @csc-protocol/token-saver | 2026-12-02 |
+| [MAL-2026-20966](https://osv.dev/vulnerability/MAL-2026-20966) | @csc-protocol/wireless-adaptive-core | 2026-12-02 |
 | [MAL-2026-20967](https://osv.dev/vulnerability/MAL-2026-20967) | c2pa-verified-feed-mcp | 2026-12-02 |
 | [MAL-2026-20972](https://osv.dev/vulnerability/MAL-2026-20972) | mcp-crypto-timestamp-notary | 2026-12-02 |
 | [MAL-2026-20973](https://osv.dev/vulnerability/MAL-2026-20973) | mcp-deterministic-simplex-solver | 2026-12-02 |

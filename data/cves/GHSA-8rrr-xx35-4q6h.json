@@ -60,7 +60,7 @@
     "nvd_published_at": "2026-09-24T15:17:22Z",
     "severity": "CRITICAL",
     "component": "gateways_and_proxies",
-    "triage": "pending"
+    "summary_short": "Unvalidated resource_metadata URL from a server's WWW-Authenticate header allowed server-side request forgery."
   },
   "severity": [
     {

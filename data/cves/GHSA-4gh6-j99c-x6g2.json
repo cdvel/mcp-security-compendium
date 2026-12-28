@@ -60,7 +60,7 @@
     "nvd_published_at": "2026-09-24T15:17:23Z",
     "severity": "HIGH",
     "component": "gateways_and_proxies",
-    "triage": "pending"
+    "summary_short": "SSE transport's token-attaching fetch wrapper could expose bearer tokens to unintended origins."
   },
   "severity": [
     {
