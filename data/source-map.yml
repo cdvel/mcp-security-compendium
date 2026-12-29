@@ -1,4 +1,4 @@
-# Source map: the sources kept at review (2026-10-28) and the entry each became.
+# Source map: the sources kept at review (2026-10-28) and at later discovery scans, and the entry each became.
 # `merge` means the source was added to that entry's `sources`. Candidates that were dropped, and the
 # reasons, stay in the maintainer's notes; the counts at each stage are in METHODOLOGY.md.
 - section: specification_and_authorization
@@ -316,3 +316,49 @@
   url: https://www.theregister.com/2026/01/20/anthropic_prompt_injection_flaws/
   decision: keep
   entry: mcp-server-git-advisories
+# Discovery scan, 2026-12-29
+- section: research
+  title: 'SAF-MCP: Secure Agentic Framework for Model Context Protocol'
+  url: https://github.com/secure-agentic-framework/saf-mcp
+  decision: keep
+  entry: saf-mcp
+- section: research
+  title: Damn Vulnerable Model Context Protocol (DVMCP)
+  url: https://github.com/harishsg993010/damn-vulnerable-MCP-server
+  decision: keep
+  entry: damn-vulnerable-mcp-server
+- section: research
+  title: CIS Controls v8.1 Model Context Protocol (MCP) Companion Guide
+  url: https://www.cisecurity.org/insights/white-papers/controls-v8-1-model-context-protocol-companion-guide
+  decision: keep
+  entry: cis-controls-mcp-companion-guide
+- section: registries_and_supply_chain
+  title: 'zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users'
+  url: https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised
+  decision: keep
+  entry: stepsecurity-zotero-mcp-server-compromise
+- section: incidents
+  title: MCP SDK OAuth Flaw Enabled Account Takeover
+  url: https://cycode.com/blog/mcp-python-sdk-oauth-account-takeover/
+  decision: keep
+  entry: cycode-mcp-python-sdk-oauth
+- section: research
+  title: 'Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools'
+  url: https://arxiv.org/abs/2611.36552
+  decision: keep
+  entry: agent-smith-scan-mcp
+- section: research
+  title: 'MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study'
+  url: https://arxiv.org/abs/2611.03555
+  decision: keep
+  entry: mcp-tool-poisoning-cross-framework
+- section: research
+  title: 'A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem'
+  url: https://arxiv.org/abs/2609.26761
+  decision: keep
+  entry: a2m-mcp-agent-hijacking
+- section: research
+  title: 'Tracing MCP Security Vulnerabilities: Constructing and Analyzing an MCP Security Vulnerability Dataset'
+  url: https://arxiv.org/abs/2611.11104
+  decision: keep
+  entry: mcp-vulnerability-dataset

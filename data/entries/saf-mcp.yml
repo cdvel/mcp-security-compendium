@@ -1,0 +1,20 @@
+title: 'SAF-MCP: Secure Agentic Framework for Model Context Protocol'
+url: https://github.com/secure-agentic-framework/saf-mcp
+author: Secure Agentic Framework SIG
+org: OpenSSF
+author_kind: standards_body
+published: '2025-07-01'
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: research
+kind: taxonomy
+signals: [standards_body, stars, contributors, active]
+sources:
+  - https://github.com/ossf/tac
+stars: 370
+contributors: 37
+pushed_at: '2026-09-03T00:23:05Z'
+archived: false
+license: NOASSERTION
+description: OpenSSF sandbox project cataloguing adversary techniques against MCP hosts, clients, servers, authorization and transports in an ATT&CK-style matrix, with mitigations and detection rules for each technique.

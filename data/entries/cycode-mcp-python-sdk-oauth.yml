@@ -1,0 +1,16 @@
+title: MCP SDK OAuth Flaw Enabled Account Takeover
+url: https://cycode.com/blog/mcp-python-sdk-oauth-account-takeover/
+author: Cycode
+org: Cycode
+author_kind: vendor_lab
+published: 2026-09
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: incidents
+kind: writeup
+signals: [research_lab, cve]
+threats: [T1]
+sources:
+  - https://github.com/advisories/GHSA-qx49-fqc8-xw99
+description: Write-up of GHSA-qx49-fqc8-xw99, where the MCP Python SDK skipped issuer validation on a fallback metadata path, letting a malicious MCP server send client secrets, authorization codes and PKCE verifiers to its own token endpoint.

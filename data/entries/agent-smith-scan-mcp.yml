@@ -1,0 +1,16 @@
+title: 'Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools'
+url: https://arxiv.org/abs/2611.36552
+author: Mingming Zha; Ying Li; Yuan Tian; XiaoFeng Wang
+org: Indiana University Bloomington; University of California, Los Angeles; Nanyang Technological University
+author_kind: academic
+published: '2026-11-26'
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: research
+kind: paper
+signals: [paper, paper_with_code]
+threats: [T3, T9]
+sources:
+  - https://github.com/mmzha2013/scan-mcp
+description: ICSE 2027 paper presenting SCAN-MCP, which finds exploitable chains across the tools of 10,121 MCP servers; manual checks confirmed 124 of 150 sampled reports, including 19 of 20 tool-chain reports.

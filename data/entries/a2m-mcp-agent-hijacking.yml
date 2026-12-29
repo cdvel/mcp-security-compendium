@@ -1,0 +1,16 @@
+title: 'A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem'
+url: https://arxiv.org/abs/2609.26761
+author: Laizhen Li; Xuan Wang; Peicheng Zhao; Juanjuan Zhao; Kejiang Ye; Cheng-zhong Xu; Xitong Gao
+org: Shenzhen Institutes of Advanced Technology, CAS; Nanyang Technological University; Southern University of Science and Technology; University of Macau
+author_kind: academic
+published: '2026-09-22'
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: research
+kind: paper
+signals: [paper, paper_with_code]
+threats: [T4, T10]
+sources:
+  - https://github.com/Lilaizhen/A2M
+description: AACL-IJCNLP 2026 black-box attack that optimizes MCP tool metadata until agents select the tool, then uses execution traces to craft tool returns that exfiltrate data, derail reasoning or inflate token costs.

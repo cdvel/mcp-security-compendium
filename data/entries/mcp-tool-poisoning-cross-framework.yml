@@ -1,0 +1,16 @@
+title: 'MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study'
+url: https://arxiv.org/abs/2611.03555
+author: Farooq Shaikh; Biagio Montaruli
+org: Dynatrace
+author_kind: vendor_lab
+published: '2026-11-02'
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: research
+kind: paper
+signals: [paper, paper_with_code]
+threats: [T4]
+sources:
+  - https://github.com/dynatrace-research/mcpvenom
+description: AISec '26 measurement of MCP tool poisoning with real tool execution across 12 agent frameworks, 18 models and 45 scenarios; 22.9% of cells were vulnerable and no framework had an intentional defense.

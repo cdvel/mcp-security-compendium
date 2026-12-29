@@ -1,0 +1,18 @@
+title: 'zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users'
+url: https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised
+author: Venkata Gopi Yamparala
+org: StepSecurity
+author_kind: vendor_lab
+published: '2026-12-10'
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: registries_and_supply_chain
+kind: writeup
+signals: [research_lab, cve]
+threats: [T11]
+sources:
+  - https://osv.dev/vulnerability/MAL-2026-21771
+  - https://github.com/advisories/GHSA-997x-r2vh-w8r5
+  - https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper
+description: Analysis of zotero-mcp-server 0.18.1, published to PyPI by the project's own release workflow with valid provenance, which ran a macOS and Windows dropper on any zotero-mcp command, including the serve command MCP clients start.
