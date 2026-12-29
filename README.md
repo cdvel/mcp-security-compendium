@@ -6,7 +6,7 @@
 
 ![Entries verified 2026-12-01](https://img.shields.io/badge/entries_verified-2026--12--01-2ea44f) ![Advisories updated](https://img.shields.io/github/last-commit/cdvel/mcp-security-compendium?path=data%2Fcves&label=advisories%20updated) ![Nightly CVE watch status](https://img.shields.io/github/actions/workflow/status/cdvel/mcp-security-compendium/cves.yml?label=nightly%20cve%20watch)
 
-62 entries · 149 advisories · 75 malicious packages · CC BY 4.0
+62 entries · 362 advisories · 222 malicious packages · CC BY 4.0
 
 [Start here](#start-here) · [Contents](#contents) · [CVE tracker](#cve-tracker) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ MCP security material is spread across spec pages, lab write-ups, papers and adv
 - [Registries and supply chain](#registries-and-supply-chain) (5)
 - [Threat models and research](#threat-models-and-research) (14)
 - [Incidents](#incidents) (10)
-- [CVE tracker](#cve-tracker) (149)
+- [CVE tracker](#cve-tracker) (362)
 
 ## Start here
 
@@ -148,7 +148,7 @@ Documented exploitation or disclosure involving MCP deployments.
 
 ## CVE tracker
 
-The 20 newest of 149 advisories. The full list, and 75 malicious packages, are in [CVES.md](CVES.md).
+The 20 newest of 362 advisories. The full list, and 222 malicious packages, are in [CVES.md](CVES.md).
 
 | ID | Aliases | Package | Component | Severity | Published | Summary |
 |---|---|---|---|---|---|---|

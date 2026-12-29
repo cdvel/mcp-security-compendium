@@ -75,7 +75,8 @@ These differ from the defaults used across compendiums:
 | Adversarial review (2026-10-28) | 54 findings: 2 entries dropped, 24 entries corrected, 1 exclusion reversed, 2 advisories added |
 | Published set (2026-10-28) | 62 entries, 68 advisories; 2 excluded |
 | CVE catch-up (2026-11-14) | 58 candidates since 2026-10-28: 29 advisories and 21 malicious packages added, 8 excluded |
-| Current | 62 entries, 91 advisories, 27 malicious packages; 10 excluded (`data/cve-exclusions.json`) |
+| CVE backfill (2026-12-29) | 362 older records from OSV's full exports that match the scope or name rule, missed because the nightly watch reads only the last 72 hours: 213 advisories and 147 malicious packages added, 2 excluded |
+| Current | 62 entries, 362 advisories, 222 malicious packages; 80 excluded (`data/cve-exclusions.json`) |
 
 ## Limits
 
