@@ -75,7 +75,8 @@ These differ from the defaults used across compendiums:
 | Adversarial review (2026-10-28) | 54 findings: 2 entries dropped, 24 entries corrected, 1 exclusion reversed, 2 advisories added |
 | Published set (2026-10-28) | 62 entries, 68 advisories; 2 excluded |
 | CVE catch-up (2026-11-14) | 58 candidates since 2026-10-28: 29 advisories and 21 malicious packages added, 8 excluded |
-| Current | 62 entries, 91 advisories, 27 malicious packages; 10 excluded (`data/cve-exclusions.json`) |
+| Discovery scan (2026-12-29) | 9 entries added from GitHub, arXiv, standards bodies and vendor research; 2 approved candidates held for checks |
+| Current | 71 entries, 149 advisories, 75 malicious packages; 78 excluded (`data/cve-exclusions.json`) |
 
 ## Limits
 
