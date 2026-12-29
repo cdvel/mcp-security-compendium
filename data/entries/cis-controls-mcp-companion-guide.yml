@@ -1,0 +1,15 @@
+title: CIS Controls v8.1 Model Context Protocol (MCP) Companion Guide
+url: https://www.cisecurity.org/insights/white-papers/controls-v8-1-model-context-protocol-companion-guide
+author: Andrew Dannenberger; Shreyans Mehta
+org: Center for Internet Security
+author_kind: standards_body
+published: '2026-04-20'
+added: '2026-12-29'
+last_verified: '2026-12-29'
+source_type: primary
+section: research
+kind: guide
+signals: [standards_body]
+sources:
+  - https://learn.cisecurity.org/controls-v8-1-mcp-companion-guide
+description: CIS guide that interprets every CIS Controls v8.1 Safeguard for MCP deployments, naming the MCP components each one affects and the evidence that shows it is working.
